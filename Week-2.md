@@ -1,2 +1,0 @@
-- Started working on the ERD of our database nearly finished
-- Did some research regarding how a restaurant's database is supposed to work and look
