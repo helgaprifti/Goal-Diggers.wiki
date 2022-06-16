@@ -1,3 +1,11 @@
+* Week 10 -
+    1. On week 10 it was certain that we had to work really hard on the web application so we directly started working on the project, we really wanted 
+       to apply the pair programming strategy on the project but that was not possible cause we did not have enough people to work on the application 
+       (this was another loophole on the distribution of the groups, and this effected really negatively on our working route). We struggled a lot cause 
+       the time given by the professor was not on our side. What we had to do was to get together and started working with the back end of the project 
+       which would connect with our database (PhpMyadmin), right after we tried to conclude this part we also created a front end interface to connect 
+       with our back end. I am really sorry but every single detail of the work distribution for this project was not fair for us, since we are all being 
+      graded on the same work rate.
 * Week 9 - 
     1. On the first stages of week 8 I concluded the data flow diagrams, "Level 0", "Level 1", "Level 2", I had some difficulties on concluding Level 2 
        but after some consultation with the team I was able to come to a final version of it.
