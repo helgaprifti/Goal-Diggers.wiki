@@ -20,5 +20,12 @@
        application.
     2. Also that set the basics for me to start constructing the activity diagrams. Cause since now i know what each user is possible to do I can predict  
        each movement that the user can make.
-
+* Week 6 - 
+    1. I was able to conclude the requirement work and also the use cases, I had some doubt about the different cases I could add or remove but in the 
+       team meeting everything was more clear, so i could have a better judgement on what to do.
+    2. I made the initial steps on working on the activity diagram, as said before working on the use cases helped me have a better understanding and set 
+       the basis for the construct of the activity diagrams.
+* Week 7 -
+    1. Week 7 was midterm week so I did not have much time to work on the diagrams but I tried to connect the knowledge I had to learn for my exam with 
+       the given final project.
 
