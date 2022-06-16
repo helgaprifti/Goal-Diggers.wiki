@@ -1,6 +1,4 @@
 *Week 9 - 
-    1. 
-*Week 9 - 
     1. On the first stages of week 8 I concluded the data flow diagrams, "Level 0", "Level 1", "Level 2", I had some difficulties on concluding Level 2 
        but after some consultation with the team I was able to come to a final version of it.
     2. On later stages of this week we started really discussing on how the application would be created and how we would separate the work for the 
