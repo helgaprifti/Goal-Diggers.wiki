@@ -1,3 +1,17 @@
+*Week 9 - 
+    1. 
+*Week 8 - 
+    1. On the first stages of week 8 I concluded the data flow diagrams, "Level 0", "Level 1", "Level 2", I had some difficulties on concluding Level 2 
+       but after some consultation with the team I was able to come to a final version of it.
+    2. On later stages of this week we started really discussing on how the application would be created and how we would separate the work for the 
+       front, back and database levels. I really hope that one of the professors is really reading this because the distribution of the work in our group
+       was really hard this for the fact that the group formations were totally biased. Anyways we tried to do the best for the group.
+*Week 8 - 
+    1. Right after the midterm season finished I continued with the given diagrams by concluding the activity diagram which firstly I made a first draft 
+       then I discussed the draft with the group, after we came to some different changes I updated the draft and made a final version of the activity
+       diagram
+    2. After finishing the activity diagram I started working on the data flow diagram on which I started by the first level, which is "Level 0". Since 
+       that was the simplest level I did not have much trouble working.
 * Week 7 -
     1. Week 7 was midterm week so I did not have much time to work on the diagrams but I tried to connect the knowledge I had to learn for my exam with 
        the given final project.
