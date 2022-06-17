@@ -6,3 +6,10 @@ Week 1
 Week 2
 - Started working on the ERD of our database nearly finished
 - Did some research regarding how a restaurant's database is supposed to work and look
+
+Week 3
+- Finished working on the database using MySQL
+- Created the Data Base Schema
+
+Week 4
+- 
