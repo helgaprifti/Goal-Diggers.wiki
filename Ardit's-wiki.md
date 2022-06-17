@@ -12,4 +12,5 @@ Week 3
 - Created the Data Base Schema
 
 Week 4
-- 
+- Worked on the requirements specification together with other members of the group
+- Helped on the Use Case Diagrams 
